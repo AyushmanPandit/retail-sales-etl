@@ -1,0 +1,4 @@
+SKU,units,unit_price,sale_date
+Shampoo,12,200,2026-12-01
+Soap,25,40,2026-12-02
+Toothpaste,NULL,80,2026-12-02
